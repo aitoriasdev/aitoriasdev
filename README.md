@@ -36,6 +36,14 @@
       <p><a href="https://cdm-optimiser.netlify.app">Live</a> · <a href="https://github.com/CDM-Optimiser/cdm-optimiser">Code</a></p>
     </td>
     <td width="50%" valign="top">
+      <h3>Shintai</h3>
+      <p>A personal app for documenting a lifelong gaming journey: every game played, a 1–10 score, completion and favourites, over a catalogue of ~28k games from Wikipedia and Wikidata. It targets WCAG 2.1 AA, with high-contrast, reduced-motion and dyslexia-friendly settings, in English and Spanish.</p>
+      <p><sub><b>Stack:</b> React · TypeScript · Vite · Hono · Zod · TanStack Query · Tailwind · Motion · SQLite · Vitest · Playwright</sub></p>
+      <p><a href="https://shintai-theta.vercel.app">Live demo</a> · <a href="https://github.com/aitoriasdev/shintai">Code</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" valign="top">
       <h3>Portfolio</h3>
       <p>My personal site: a multilingual Astro site with a Japanese-pastel design system, light/dark themes and GA4 offloaded to a web worker with Partytown.</p>
       <p><sub><b>Stack:</b> Astro v7 · Tailwind CSS v4 · TypeScript · i18n · Partytown · Oxc</sub></p>
@@ -47,7 +55,7 @@
 ## Tech stack
 
 <div align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,react,astro,tailwind,vite,supabase,electron,html,css,git&perline=11" alt="TypeScript, JavaScript, React, Astro, Tailwind CSS, Vite, Supabase, Electron, HTML, CSS, Git" />
+  <img src="https://skillicons.dev/icons?i=ts,js,react,astro,tailwind,vite,supabase,electron,vitest,html,css,git&perline=12" alt="TypeScript, JavaScript, React, Astro, Tailwind CSS, Vite, Supabase, Electron, Vitest, HTML, CSS, Git" />
 </div>
 
 ## GitHub activity
